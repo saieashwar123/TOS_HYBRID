@@ -1,0 +1,11 @@
+Model,Source,MAE,RMSE,R2
+Mean curve,this work,8.266,14.208,0.465
+Median curve,this work,7.536,14.511,0.442
+Random forest (regional timing),this work,6.614,11.172,0.669
+Polar-LSTM,this work,7.856,14.136,0.471
+"CNN-LSTM, corrected input",this work,7.839,14.206,0.466
+"CNN-LSTM, original input (÷255, zero-pad)",this work,7.837,14.173,0.468
+ViT+Dense (original notebook),reported in original notebooks,8.213,,
+ViT+LSTM (original notebook),reported in original notebooks,8.2203,,
+Deep ViT+LSTM (original notebook),reported in original notebooks,8.1491,,
+3D CNN (original notebook),reported in original notebooks,8.5879,,

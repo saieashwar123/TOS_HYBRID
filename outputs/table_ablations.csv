@@ -1,0 +1,9 @@
+Ablation,MAE,R2
+Mean curve: random slice-level 5-fold (leaky),9.025,0.458
+Polar-LSTM: random slice-level 5-fold (leaky),8.682,0.444
+Mean curve: subject-grouped 5-fold,9.284,0.427
+Polar-LSTM: subject-grouped 5-fold,9.12,0.4
+Polar-LSTM: zero-padding of 20-frame slices,9.142,0.399
+Polar-LSTM: temporal resampling (default),9.12,0.4
+ViT encoder + temporal mean-pooling,9.033,0.418
+ViT encoder + LSTM,8.937,0.419

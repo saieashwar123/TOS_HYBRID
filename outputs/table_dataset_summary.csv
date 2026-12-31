@@ -1,0 +1,10 @@
+Property,Value
+Slices (samples),128
+Subjects,24
+Slices per subject (min/median/max),2/5/9
+Mask size,80 × 80 px (binary)
+Frames per slice,"25 (n=113), 20 (n=15)"
+ToS vector length,126
+ToS range (ms),17.0–118.2
+ToS mean ± SD (ms),29.0 ± 20.9
+Values at 17 ms floor (%),60.7

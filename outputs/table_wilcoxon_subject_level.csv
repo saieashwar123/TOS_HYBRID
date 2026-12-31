@@ -1,0 +1,10 @@
+Model vs mean curve,n_subjects,median_diff,W,p,n_better
+Median curve,24,-0.3598,68.0,0.0179,16
+Random forest (regional timing),24,-0.151,102.0,0.178,17
+Polar-LSTM,24,-0.063,108.0,0.2405,12
+Polar-TCN,24,-0.132,110.0,0.2643,16
+CNN-LSTM (image),24,-0.3227,45.0,0.0018,17
+ViT-LSTM (image),24,-0.3322,51.0,0.0035,17
+ViT-MeanPool (image),24,-0.1514,69.0,0.0194,17
+3D CNN (image),24,0.105,112.0,0.2897,10
+"Ensemble (all learned, uniform)",24,-0.1195,59.0,0.0079,18
